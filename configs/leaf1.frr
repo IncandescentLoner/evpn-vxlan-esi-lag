@@ -1,0 +1,7 @@
+router bgp 65000
+ bgp router-id 10.0.0.1
+ neighbor 10.0.0.2 remote-as 65000
+ address-family l2vpn evpn
+  neighbor 10.0.0.2 activate
+  advertise-all-vni
+ exit-address-family
